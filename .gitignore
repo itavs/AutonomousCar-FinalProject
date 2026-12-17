@@ -1,0 +1,33 @@
+# Local environments and tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.local.*
+*.pem
+*.key
+secrets/
+
+# Camera recordings and generated output
+runs/
+recordings/
+references/videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.log
